@@ -1,4 +1,4 @@
-`from openpyxl import Workbook
+from openpyxl import Workbook
 import openpyxl
 import datetime
 wb = openpyxl.load_workbook('脆弱性スキャン管理表.xlsx')
@@ -27,4 +27,4 @@ for row in cell_range:
             row[7].value = cvss4_69
             row[8].value = cvss4
 
-print("結果：Done")`
+print("結果：Done")
